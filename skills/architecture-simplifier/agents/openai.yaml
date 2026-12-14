@@ -1,0 +1,6 @@
+interface:
+  display_name: "Architecture Simplifier"
+  short_description: "First-principles architecture review and safe simplification roadmap"
+  default_prompt: "Review this repository from first principles, run the independent blind-spot gate, validate the report, then save a prioritized simplification plan. Do not modify source code."
+policy:
+  allow_implicit_invocation: false
